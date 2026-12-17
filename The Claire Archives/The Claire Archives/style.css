@@ -1,0 +1,1669 @@
+/* =========================================
+   GENERAL
+========================================= */
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+/* =========================================
+   ARCHIVE ENTRANCE
+========================================= */
+
+
+.archive-home {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle,
+            #1c1c1c,
+            #050505
+        );
+
+    color: #e5e5e5;
+
+}
+
+
+.login-screen {
+
+    width: 650px;
+
+    padding: 50px;
+
+    position: relative;
+
+    text-align: center;
+
+    background:
+        #111;
+
+    border:
+        2px solid #555;
+
+    box-shadow:
+        0 0 40px rgba(0,0,0,.8);
+
+}
+
+
+.classified-stamp {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 20px;
+
+    padding: 8px 15px;
+
+    border:
+        3px solid #b30000;
+
+    color: #e00000;
+
+    font-weight: bold;
+
+    transform:
+        rotate(8deg);
+
+}
+
+
+.archive-icon {
+
+    font-size: 70px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.login-screen h1 {
+
+    margin: 10px 0;
+
+    font-size: 42px;
+
+    letter-spacing: 5px;
+
+}
+
+
+.subtitle {
+
+    letter-spacing: 4px;
+
+    color: #888;
+
+}
+
+
+.warning {
+
+    margin: 30px 0;
+
+    padding: 12px;
+
+    border:
+        1px solid #8c7600;
+
+    color: #e6c900;
+
+    letter-spacing: 2px;
+
+}
+
+
+.login-box {
+
+    padding: 30px;
+
+    background:
+        #191919;
+
+    border:
+        1px solid #333;
+
+}
+
+
+.login-box label {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.login-box input {
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 15px;
+
+    background:
+        #050505;
+
+    color: white;
+
+    border:
+        1px solid #555;
+
+    text-align: center;
+
+    font-size: 20px;
+
+}
+
+
+.login-box button {
+
+    width: 100%;
+
+    padding: 15px;
+
+    background:
+        #333;
+
+    color: white;
+
+    border:
+        1px solid #777;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+
+.login-box button:hover {
+
+    background:
+        #555;
+
+}
+
+
+#message {
+
+    min-height: 25px;
+
+    margin-bottom: 0;
+
+}
+
+
+.success {
+
+    color: #55ff77;
+
+}
+
+
+.error {
+
+    color: #ff4444;
+
+}
+
+
+.clearance {
+
+    margin-top: 30px;
+
+    color: #666;
+
+}
+
+
+.classified {
+
+    font-size: 11px;
+
+    color: #555;
+
+}
+
+
+/* =========================================
+   COLLECTION
+========================================= */
+
+
+.collection-page {
+
+    background:
+        #d8d0bc;
+
+    color: #222;
+
+    padding-bottom: 50px;
+
+}
+
+
+.collection-header {
+
+    text-align: center;
+
+    padding: 50px 20px 20px;
+
+}
+
+
+.archive-number {
+
+    font-family: monospace;
+
+    color: #777;
+
+}
+
+
+.collection-header h1 {
+
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 48px;
+
+    margin: 15px;
+
+}
+
+
+.collection-header p {
+
+    color: #666;
+
+}
+
+
+/* =========================================
+   COLLAGE
+========================================= */
+
+
+.collage {
+
+    width: 900px;
+
+    max-width: 90%;
+
+    min-height: 600px;
+
+    margin: 20px auto;
+
+    position: relative;
+
+    background:
+        #eee5cf;
+
+    border:
+        2px solid #aaa;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.25);
+
+}
+
+
+/* =========================================
+   INTEREST CARDS
+========================================= */
+
+
+.interest-card {
+
+    position: absolute;
+
+    width: 260px;
+
+    min-height: 180px;
+
+    padding: 25px;
+
+    text-decoration: none;
+
+    color: white;
+
+    box-shadow:
+        0 10px 20px rgba(0,0,0,.25);
+
+    transition:
+        transform .25s,
+        box-shadow .25s;
+
+    cursor: pointer;
+
+}
+
+
+.interest-card:hover {
+
+    transform:
+        scale(1.08)
+        rotate(0deg);
+
+    box-shadow:
+        0 20px 35px rgba(0,0,0,.35);
+
+    z-index: 10;
+
+}
+
+
+.card-icon {
+
+    font-size: 50px;
+
+}
+
+
+.interest-card h2 {
+
+    margin:
+        10px 0 5px;
+
+}
+
+
+.interest-card p {
+
+    margin: 0;
+
+    font-family: monospace;
+
+}
+
+
+.resident-evil {
+
+    top: 60px;
+
+    left: 70px;
+
+    background:
+        #4b1717;
+
+    transform:
+        rotate(-5deg);
+
+}
+
+
+.gaming {
+
+    top: 70px;
+
+    right: 70px;
+
+    background:
+        #243b50;
+
+    transform:
+        rotate(4deg);
+
+}
+
+
+.music {
+
+    bottom: 60px;
+
+    left: 300px;
+
+    background:
+        #51402a;
+
+    transform:
+        rotate(-2deg);
+
+}
+
+
+.locked {
+
+    display: block;
+
+    margin-top: 20px;
+
+    font-size: 12px;
+
+    opacity: .7;
+
+}
+
+
+/* =========================================
+   CENTER
+========================================= */
+
+
+.collection-center {
+
+    position: absolute;
+
+    top: 245px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    width: 180px;
+
+    height: 110px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        #fff8dc;
+
+    border:
+        1px solid #aaa;
+
+    box-shadow:
+        0 8px 15px rgba(0,0,0,.2);
+
+    font-size: 35px;
+
+    z-index: 5;
+
+}
+
+
+.collection-center span {
+
+    font-family:
+        Georgia,
+        serif;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+}
+
+
+.collection-center small {
+
+    font-family: monospace;
+
+    font-size: 9px;
+
+    color: #777;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+
+footer {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+
+footer a {
+
+    color: #333;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================
+   RESIDENT EVIL PAGE
+========================================= */
+
+
+.resident-page {
+
+    background:
+        #100707;
+
+    color: #eee;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px;
+
+}
+
+
+.resident-archive {
+
+    width: 1000px;
+
+    max-width: 95%;
+
+    padding: 45px;
+
+    background:
+        #1b1111;
+
+    border:
+        2px solid #702020;
+
+    box-shadow:
+        0 0 40px black;
+
+}
+
+
+.file-number {
+
+    font-family: monospace;
+
+    color: #a33;
+
+}
+
+
+.resident-archive h1 {
+
+    font-size: 50px;
+
+    margin:
+        10px 0 20px;
+
+}
+
+
+.classified-line {
+
+    padding: 10px;
+
+    background:
+        #300;
+
+    color: #ff7777;
+
+    font-family: monospace;
+
+}
+
+
+.archive-content {
+
+    display: flex;
+
+    gap: 40px;
+
+    margin-top: 35px;
+
+}
+
+
+.placeholder-image {
+
+    width: 45%;
+
+    min-height: 350px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        #080808;
+
+    border:
+        2px dashed #555;
+
+    font-size: 100px;
+
+}
+
+
+.placeholder-image span {
+
+    font-size: 14px;
+
+    color: #777;
+
+    margin-top: 15px;
+
+}
+
+
+.archive-info {
+
+    flex: 1;
+
+}
+
+
+.fact-box {
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    background:
+        #120909;
+
+    border:
+        1px solid #522;
+
+}
+
+
+.fact-box h3 {
+
+    margin-top: 0;
+
+    color: #d55;
+
+}
+
+
+.quote {
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    border-left:
+        4px solid #a33;
+
+    font-style: italic;
+
+    color: #aaa;
+
+}
+
+
+.back-button {
+
+    display: inline-block;
+
+    margin-top: 35px;
+
+    padding: 12px 20px;
+
+    background:
+        #401010;
+
+    color: white;
+
+    text-decoration: none;
+
+    border:
+        1px solid #833;
+
+}
+
+
+.back-button:hover {
+
+    background:
+        #681818;
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+
+@media (max-width: 700px) {
+
+
+    .login-screen {
+
+        width: 90%;
+
+        padding: 30px 20px;
+
+    }
+
+
+    .login-screen h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .collage {
+
+        min-height: 900px;
+
+    }
+
+
+    .interest-card {
+
+        width: 210px;
+
+    }
+
+
+    .resident-archive {
+
+        padding: 25px;
+
+    }
+
+
+    .archive-content {
+
+        flex-direction: column;
+
+    }
+
+
+    .placeholder-image {
+
+        width: 100%;
+
+    }
+
+}\n\n/* =========================================\n   VERSION 1.1 // GAMES ARCHIVE\n========================================= */\n\n.open-file {\n    display: block;\n    margin-top: 20px;\n    font-size: 12px;\n    opacity: .8;\n    font-weight: bold;\n}\n\n.games-page {\n    background: #d8d0bc;\n    color: #222;\n    padding: 45px 20px;\n}\n\n.games-archive {\n    width: 1000px;\n    max-width: 95%;\n    margin: 0 auto;\n    padding: 45px;\n    background: #eee5cf;\n    border: 2px solid #aaa;\n    box-shadow: 0 15px 35px rgba(0,0,0,.25);\n}\n\n.games-archive > h1 {\n    margin: 10px 0;\n    font-family: Georgia, serif;\n    font-size: 46px;\n}\n\n.games-intro {\n    color: #666;\n    margin-bottom: 40px;\n}\n\n.game-file-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 25px;\n}\n\n.game-file {\n    position: relative;\n    min-height: 300px;\n    padding: 38px 25px 25px;\n    color: #eee;\n    text-decoration: none;\n    box-shadow: 0 10px 20px rgba(0,0,0,.22);\n    border: 1px solid rgba(255,255,255,.18);\n    transition: transform .2s, box-shadow .2s;\n}\n\n.game-file:hover {\n    transform: translateY(-7px);\n    box-shadow: 0 18px 30px rgba(0,0,0,.3);\n}\n\n.file-tab {\n    position: absolute;\n    top: 0;\n    left: 18px;\n    padding: 7px 12px;\n    background: #d8d0bc;\n    color: #333;\n    font: bold 11px monospace;\n}\n\n.game-icon {\n    display: block;\n    margin: 15px 0;\n    font-size: 58px;\n}\n\n.game-file h2 {\n    margin: 5px 0 12px;\n}\n\n.game-file p {\n    min-height: 42px;\n    font-family: monospace;\n    opacity: .8;\n}\n\n.re-file { background: #4b1717; }\n.dragon-file { background: #34402c; }\n.cyber-file { background: #29384b; }\n\n.games-back {\n    display: inline-block;\n    margin-top: 40px;\n    color: #333;\n    font-weight: bold;\n}\n\n@media (max-width: 800px) {\n    .game-file-grid { grid-template-columns: 1fr; }\n    .games-archive { padding: 28px; }\n    .games-archive > h1 { font-size: 34px; }\n}\n
+/* =========================================
+   GAMING ARCHIVES — VERSION 1.2
+========================================= */
+.games-page {
+    background: #d8d0bc;
+    color: #222;
+    padding-bottom: 50px;
+}
+
+.games-header {
+    width: 900px;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 45px 20px 10px;
+    text-align: center;
+    position: relative;
+}
+
+.games-header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 8px 0 10px;
+}
+
+.games-header > p:not(.archive-number) {
+    color: #666;
+    margin: 0;
+}
+
+.games-controller { font-size: 48px; }
+
+.games-secret {
+    position: absolute;
+    top: 45px;
+    right: 15px;
+    padding: 8px 14px;
+    border: 3px solid #9b2828;
+    color: #9b2828;
+    font-weight: bold;
+    transform: rotate(7deg);
+}
+
+.claire-quote {
+    display: inline-block;
+    margin-top: 22px;
+    padding-top: 12px;
+    border-top: 1px solid #aaa18e;
+    font-family: monospace;
+    color: #555;
+    line-height: 1.5;
+}
+
+.claire-quote span { font-size: 12px; }
+
+.games-collage {
+    width: 900px;
+    max-width: 90%;
+    min-height: 610px;
+    margin: 20px auto;
+    position: relative;
+    background: #eee5cf;
+    border: 2px solid #aaa;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.game-dossier {
+    position: absolute;
+    width: 290px;
+    min-height: 190px;
+    padding: 25px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 10px 20px rgba(0,0,0,.28);
+    transition: transform .25s, box-shadow .25s;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.game-dossier:hover {
+    transform: scale(1.06) rotate(0deg);
+    box-shadow: 0 20px 35px rgba(0,0,0,.38);
+    z-index: 10;
+}
+
+.game-dossier .game-icon { font-size: 48px; }
+.game-dossier h2 { margin: 10px 0 5px; font-size: 26px; }
+.game-dossier p { margin: 0; font-family: monospace; }
+.game-dossier .open-file { display: block; margin-top: 20px; font-weight: bold; }
+.file-code { position: absolute; top: 16px; right: 18px; font-family: monospace; opacity: .65; }
+.flavor-note { display: block; margin-top: 9px; font: 10px monospace; opacity: .62; letter-spacing: 1px; }
+
+/* Same red-folder identity Resident Evil had on the Collection page. */
+.resident-dossier {
+    top: 70px;
+    left: 55px;
+    background: #4b1717;
+    transform: rotate(-5deg);
+}
+
+.dragon-dossier {
+    top: 75px;
+    right: 55px;
+    background: #352044;
+    border-bottom: 4px solid #755b8f;
+    transform: rotate(4deg);
+}
+
+.dragon-dossier::after {
+    content: "✦";
+    position: absolute;
+    right: 20px;
+    bottom: 12px;
+    font-size: 58px;
+    opacity: .10;
+}
+
+.cyber-dossier {
+    bottom: 55px;
+    left: 50%;
+    background: #17191a;
+    border: 2px solid #b8ad18;
+    color: #e4db35;
+    transform: translateX(-50%) rotate(-2deg);
+}
+
+.cyber-dossier:hover { transform: translateX(-50%) scale(1.06) rotate(0deg); }
+
+.cyber-dossier::after {
+    content: "NIGHT CITY";
+    position: absolute;
+    right: -14px;
+    bottom: 22px;
+    transform: rotate(-12deg);
+    font: bold 18px monospace;
+    opacity: .13;
+}
+
+.games-center {
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff8dc;
+    border: 1px solid #aaa;
+    box-shadow: 0 8px 15px rgba(0,0,0,.2);
+    font-size: 35px;
+    z-index: 5;
+}
+
+.games-center span { font-family: Georgia, serif; font-size: 22px; font-weight: bold; }
+.games-center small { font-family: monospace; font-size: 9px; color: #777; }
+
+.games-footer { text-align: center; margin-top: 25px; }
+.games-footer a { color: #333; font-weight: bold; }
+
+@media (max-width: 760px) {
+    .games-secret { position: static; display: inline-block; margin-bottom: 15px; }
+    .games-header h1 { font-size: 36px; }
+    .games-collage { min-height: auto; padding: 25px; }
+    .game-dossier, .resident-dossier, .dragon-dossier, .cyber-dossier {
+        position: relative;
+        top: auto; right: auto; bottom: auto; left: auto;
+        width: 100%;
+        margin: 20px 0;
+        transform: none;
+    }
+    .game-dossier:hover, .cyber-dossier:hover { transform: scale(1.02); }
+    .games-center { position: relative; top: auto; left: auto; transform: none; margin: 25px auto; }
+}
+\n\n/* =========================================\n   VERSION 1.3 // GAME DETAIL ARCHIVES\n========================================= */\n.game-detail-page {\n    color: #eee;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    padding: 40px;\n}\n\n.game-detail-archive {\n    width: 1000px;\n    max-width: 95%;\n    padding: 45px;\n    box-shadow: 0 0 40px black;\n}\n\n.game-detail-archive h1 {\n    font-size: 50px;\n    margin: 10px 0 20px;\n}\n\n/* Dragon Age keeps the Resident Evil dossier structure,\n   but shifts the archive into a deep Inquisition-purple theme. */\n.dragon-page { background: #0d0711; }\n.dragon-archive { background: #1a1021; border: 2px solid #674181; }\n.dragon-archive .file-number { color: #aa7bc8; }\n.dragon-archive .classified-line { background: #2c123b; color: #c995ec; }\n.dragon-archive .fact-box { background: #120b17; border: 1px solid #5e3976; }\n.dragon-archive .fact-box h3 { color: #b982dc; }\n.dragon-archive .quote { border-left-color: #7f4ca0; color: #bca7c8; }\n.dragon-archive .back-button { background: #291335; border-color: #774b91; }\n.dragon-archive .back-button:hover { background: #432056; }\n\n/* Cyberpunk keeps the same layout, but uses a Night City\n   black/yellow archive treatment. */\n.cyber-page { background: #050606; }\n.cyber-archive { background: #101313; border: 2px solid #b8ad18; }\n.cyber-archive .file-number { color: #e4db35; }\n.cyber-archive h1 { color: #f0e832; }\n.cyber-archive .classified-line { background: #292800; color: #fff64a; }\n.cyber-archive .placeholder-image { border-color: #77721a; }\n.cyber-archive .fact-box { background: #090b0b; border: 1px solid #77721a; }\n.cyber-archive .fact-box h3 { color: #eee52f; }\n.cyber-archive .quote { border-left-color: #d5ca1f; color: #c9c47d; }\n.cyber-archive .back-button { background: #262500; border-color: #c9bd19; color: #fff64a; }\n.cyber-archive .back-button:hover { background: #403d00; }\n\n@media (max-width: 700px) {\n    .game-detail-archive { padding: 25px; }\n    .game-detail-archive h1 { font-size: 36px; }\n}\n
+/* =========================================
+   VERSION 1.3.1 // DETAIL DOSSIER FIX
+   Explicitly mirrors the working Resident Evil layout.
+========================================= */
+body.dragon-page,
+body.cyber-page {
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    min-height: 100vh;
+}
+body.dragon-page { background: #0d0711; }
+body.cyber-page { background: #050606; }
+
+main.dragon-archive,
+main.cyber-archive {
+    width: 1000px;
+    max-width: 95%;
+    padding: 45px;
+    box-shadow: 0 0 40px black;
+    color: #eee;
+}
+main.dragon-archive { background: #1a1021; border: 2px solid #674181; margin-inline: auto; }
+main.cyber-archive { background: #101313; border: 2px solid #b8ad18; }
+
+.dragon-archive h1,
+.cyber-archive h1 {
+    font-size: 50px;
+    margin: 10px 0 20px;
+    color: #f2f2f2;
+}
+.cyber-archive h1 { color: #f0e832; }
+
+.dragon-archive .archive-content,
+.cyber-archive .archive-content {
+    display: flex;
+    gap: 40px;
+    margin-top: 35px;
+}
+.dragon-archive .placeholder-image,
+.cyber-archive .placeholder-image {
+    width: 45%;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #080808;
+    border: 2px dashed #555;
+    font-size: 100px;
+}
+.dragon-archive .placeholder-image { border-color: #6d557a; }
+.cyber-archive .placeholder-image { border-color: #77721a; }
+.dragon-archive .placeholder-image span,
+.cyber-archive .placeholder-image span {
+    font-size: 14px;
+    color: #888;
+    margin-top: 15px;
+}
+.dragon-archive .archive-info,
+.cyber-archive .archive-info { flex: 1; color: #eee; }
+.dragon-archive .archive-info h2,
+.cyber-archive .archive-info h2 { color: #fff; }
+.cyber-archive .archive-info h2 { color: #f0e832; }
+.dragon-archive .archive-info > p,
+.cyber-archive .archive-info > p { color: #eee; }
+
+.dragon-archive .fact-box,
+.cyber-archive .fact-box {
+    margin-top: 25px;
+    padding: 20px;
+    color: #eee;
+}
+.dragon-archive .fact-box { background: #120b17; border: 1px solid #5e3976; }
+.cyber-archive .fact-box { background: #090b0b; border: 1px solid #77721a; }
+.dragon-archive .fact-box p,
+.cyber-archive .fact-box p,
+.dragon-archive .fact-box strong,
+.cyber-archive .fact-box strong { color: #eee; }
+.dragon-archive .fact-box h3 { color: #b982dc; }
+.cyber-archive .fact-box h3 { color: #eee52f; }
+
+.dragon-archive .classified-line { background: #2c123b; color: #c995ec; }
+.cyber-archive .classified-line { background: #292800; color: #fff64a; }
+.dragon-archive .file-number { color: #aa7bc8; }
+.cyber-archive .file-number { color: #e4db35; }
+.dragon-archive .quote { border-left-color: #7f4ca0; color: #bca7c8; }
+.cyber-archive .quote { border-left-color: #d5ca1f; color: #c9c47d; }
+.dragon-archive .back-button { background: #291335; border-color: #774b91; color: white; }
+.cyber-archive .back-button { background: #262500; border-color: #c9bd19; color: #fff64a; }
+.dragon-archive .back-button:hover { background: #432056; }
+.cyber-archive .back-button:hover { background: #403d00; }
+
+@media (max-width: 700px) {
+    body.dragon-page, body.cyber-page { padding: 20px; }
+    main.dragon-archive, main.cyber-archive { padding: 25px; }
+    .dragon-archive h1, .cyber-archive h1 { font-size: 36px; }
+    .dragon-archive .archive-content, .cyber-archive .archive-content { flex-direction: column; }
+    .dragon-archive .placeholder-image, .cyber-archive .placeholder-image { width: 100%; }
+}
+\n\n/* =========================================\n   MOVIES & TV - MAIN COLLECTION CARD\n========================================= */\n\n.movies-tv {\n    top: 60px;\n    left: 70px;\n    background: #3f334d;\n    transform: rotate(-5deg);\n}\n\n/* =========================================\n   MOVIES & TV ARCHIVE DIRECTORY\n========================================= */\n\n.media-page {\n    background: #d8d0bc;\n    color: #222;\n    padding-bottom: 50px;\n}\n\n.media-header {\n    text-align: center;\n    padding: 35px 20px 15px;\n}\n\n.media-header h1 {\n    font-family: Georgia, serif;\n    font-size: 46px;\n    margin: 8px 0;\n}\n\n.media-header > p:last-of-type {\n    color: #666;\n}\n\n.media-icon {\n    font-size: 48px;\n}\n\n.media-note {\n    width: 240px;\n    margin: 20px auto 0;\n    padding-top: 12px;\n    border-top: 1px solid #aaa;\n    font-family: monospace;\n    line-height: 1.6;\n}\n\n.media-note span {\n    font-size: 12px;\n}\n\n.media-collage {\n    width: 900px;\n    max-width: 90%;\n    min-height: 600px;\n    margin: 20px auto;\n    position: relative;\n    background: #eee5cf;\n    border: 2px solid #aaa;\n    box-shadow: 0 15px 35px rgba(0,0,0,.25);\n}\n\n.show-card {\n    position: absolute;\n    width: 285px;\n    min-height: 205px;\n    padding: 25px;\n    color: white;\n    box-shadow: 0 10px 20px rgba(0,0,0,.25);\n}\n\n.show-card h2 {\n    margin: 10px 0 5px;\n    font-size: 23px;\n}\n\n.show-card p, .file-tag {\n    font-family: monospace;\n}\n\n.file-tag {\n    position: absolute;\n    top: 18px;\n    right: 20px;\n    font-size: 12px;\n    opacity: .75;\n}\n\n.show-icon {\n    font-size: 46px;\n}\n\n.compiling {\n    display: block;\n    margin-top: 20px;\n    font-family: monospace;\n    font-size: 12px;\n    opacity: .78;\n}\n\n.godzilla {\n    top: 55px;\n    left: 55px;\n    background: #27313a;\n    transform: rotate(-5deg);\n}\n\n.sinners-film {\n    top: 60px;\n    right: 55px;\n    background: #5a2d2d;\n    transform: rotate(4deg);\n}\n\n.avatar {\n    bottom: 45px;\n    left: 50%;\n    transform: translateX(-50%) rotate(-2deg);\n    background: #315b65;\n}\n\n.media-curator {\n    top: 250px;\n}\n
+/* =========================================
+   VERSION 1.5 // MOVIES & TV ARCHIVE
+========================================= */
+
+/* Move the main Movies & TV folder down so it mirrors Games on the left. */
+.movies-tv {
+    top: 105px;
+    left: 70px;
+    background: #59483d;
+    transform: rotate(-4deg);
+}
+
+.media-page-v15 {
+    background: #d8d0bc;
+    color: #222;
+    padding-bottom: 50px;
+}
+.media-header-v15 {
+    text-align: center;
+    padding: 35px 20px 15px;
+    position: relative;
+}
+.media-header-v15 h1 {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    margin: 8px 0;
+}
+.media-header-v15 > p:not(.archive-number) { color: #666; }
+.media-header-v15 .media-icon { font-size: 48px; }
+.media-header-v15 .media-note {
+    width: 240px;
+    margin: 20px auto 0;
+    padding-top: 12px;
+    border-top: 1px solid #aaa;
+    font-family: monospace;
+    line-height: 1.6;
+}
+
+.media-collage-v15 {
+    width: 900px;
+    max-width: 90%;
+    min-height: 600px;
+    margin: 20px auto;
+    position: relative;
+    background: #eee5cf;
+    border: 2px solid #aaa;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+.show-dossier {
+    position: absolute;
+    width: 290px;
+    min-height: 190px;
+    padding: 25px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 10px 20px rgba(0,0,0,.28);
+    transition: transform .25s, box-shadow .25s;
+    cursor: pointer;
+    overflow: hidden;
+}
+.show-dossier:hover {
+    transform: scale(1.06) rotate(0deg);
+    box-shadow: 0 20px 35px rgba(0,0,0,.38);
+    z-index: 10;
+}
+.show-dossier .show-icon { font-size: 48px; }
+.show-dossier h2 { margin: 10px 0 5px; font-size: 25px; }
+.show-dossier p { margin: 0; font-family: monospace; }
+.show-dossier .open-file { display: block; margin-top: 20px; font-weight: bold; }
+.show-flavor {
+    display: block;
+    margin-top: 9px;
+    font: 10px monospace;
+    opacity: .62;
+    letter-spacing: 1px;
+}
+.godzilla-v15 {
+    top: 70px;
+    left: 55px;
+    background: #581b1b;
+    transform: rotate(-5deg);
+}
+.sinners-film-v15 {
+    top: 75px;
+    right: 55px;
+    background: #293022;
+    border-bottom: 4px solid #697642;
+    transform: rotate(4deg);
+}
+.avatar-v15 {
+    bottom: 55px;
+    left: 50%;
+    background: #18334f;
+    border: 2px solid #416b93;
+    transform: translateX(-50%) rotate(-2deg);
+}
+.avatar-v15:hover { transform: translateX(-50%) scale(1.06) rotate(0deg); }
+.media-curator-v15 {
+    top: 250px;
+}
+.media-footer-v15 { text-align: center; margin-top: 25px; }
+.media-footer-v15 a { color: #333; font-weight: bold; }
+
+/* Movies & TV individual dossiers: same skeleton as the game files. */
+.show-detail-page {
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    min-height: 100vh;
+}
+.show-detail-archive {
+    width: 1000px;
+    max-width: 95%;
+    padding: 45px;
+    box-shadow: 0 0 40px black;
+    color: #eee;
+}
+.show-detail-archive h1 { font-size: 50px; margin: 10px 0 20px; }
+.show-detail-archive .archive-content { display: flex; gap: 40px; margin-top: 35px; }
+.show-detail-archive .placeholder-image {
+    width: 45%; min-height: 350px; display: flex; flex-direction: column;
+    justify-content: center; align-items: center; background: #080808;
+    border: 2px dashed #555; font-size: 100px;
+}
+.show-detail-archive .placeholder-image span { font-size: 14px; color: #888; margin-top: 15px; }
+.show-detail-archive .archive-info { flex: 1; color: #eee; }
+.show-detail-archive .archive-info h2,
+.show-detail-archive .archive-info > p,
+.show-detail-archive .fact-box p,
+.show-detail-archive .fact-box strong { color: #eee; }
+.show-detail-archive .fact-box { margin-top: 25px; padding: 20px; color: #eee; }
+
+.godzilla-page { background: #0d0505; }
+.godzilla-archive { background: #1c0d0d; border: 2px solid #7c2424; }
+.godzilla-archive .file-number { color: #e15c5c; }
+.godzilla-archive .classified-line { background: #4a0808; color: #ff8b8b; }
+.godzilla-archive .fact-box { background: #130808; border: 1px solid #7c2424; }
+.godzilla-archive .fact-box h3 { color: #ef6262; }
+.godzilla-archive .quote { border-left-color: #d43737; color: #d6aaaa; }
+.godzilla-archive .back-button { background: #430d0d; border-color: #9b3434; color: white; }
+.godzilla-archive .back-button:hover { background: #651414; }
+
+.sinners-film-page { background: #080b06; }
+.sinners-film-archive { background: #13170e; border: 2px solid #68723c; }
+.sinners-film-archive .file-number { color: #bdc979; }
+.sinners-film-archive .classified-line { background: #344014; color: #dbe891; }
+.sinners-film-archive .placeholder-image { border-color: #626b43; }
+.sinners-film-archive .fact-box { background: #0c0f08; border: 1px solid #68723c; }
+.sinners-film-archive .fact-box h3 { color: #c9d75f; }
+.sinners-film-archive .quote { border-left-color: #a8b73c; color: #c8cf9b; }
+.sinners-film-archive .back-button { background: #30380e; border-color: #7d8b38; color: white; }
+.sinners-film-archive .back-button:hover { background: #485317; }
+
+.avatar-page { background: #050b12; }
+.avatar-archive { background: #0c1928; border: 2px solid #315f8d; }
+.avatar-archive .file-number { color: #7fb4e8; }
+.avatar-archive .classified-line { background: #143c69; color: #a8d2ff; }
+.avatar-archive .placeholder-image { border-color: #365e83; }
+.avatar-archive .fact-box { background: #08121d; border: 1px solid #315f8d; }
+.avatar-archive .fact-box h3 { color: #8abcf0; }
+.avatar-archive .quote { border-left-color: #568ed0; color: #a9c3dd; }
+.avatar-archive .back-button { background: #102f50; border-color: #467cac; color: white; }
+.avatar-archive .back-button:hover { background: #18466f; }
+
+@media (max-width: 760px) {
+    .media-header-v15 h1 { font-size: 36px; }
+    .media-collage-v15 { min-height: auto; padding: 25px; }
+    .show-dossier, .godzilla-v15, .sinners-film-v15, .avatar-v15 {
+        position: relative; top: auto; right: auto; bottom: auto; left: auto;
+        width: 100%; margin: 20px 0; transform: none;
+    }
+    .show-dossier:hover, .avatar-v15:hover { transform: scale(1.02); }
+    .media-curator-v15 { position: relative; top: auto; left: auto; transform: none; margin: 25px auto; }
+}
+@media (max-width: 700px) {
+    .show-detail-page { padding: 20px; }
+    .show-detail-archive { padding: 25px; }
+    .show-detail-archive h1 { font-size: 36px; }
+    .show-detail-archive .archive-content { flex-direction: column; }
+    .show-detail-archive .placeholder-image { width: 100%; }
+}
+
+/* =========================================
+   VERSION 1.5.1 // POSITIONING PATCH
+   Only adjusts the two placements requested.
+========================================= */
+
+/* Bring Movies & TV farther into the collage so it mirrors Games on the left. */
+.collection-page .movies-tv {
+    top: 145px;
+    left: 70px;
+}
+
+/* Drop Avatar lower so the Claire curator card no longer covers its title. */
+.media-page-v15 .avatar-v15 {
+    bottom: 15px;
+}
+
+/* =========================================
+   VERSION 1.5.2 // COLLECTION + MEDIA POLISH
+   Mirror Movies & TV with Games, give it a
+   distinct dossier color, and lift Claire's
+   curator label clear of the Avatar file.
+========================================= */
+
+.collection-page .movies-tv {
+    top: 70px;
+    left: 70px;
+    background: #6a2525;
+    transform: rotate(-4deg);
+}
+
+.media-page-v15 .media-curator-v15 {
+    top: 205px;
+}
+
+/* =========================================
+   VERSION 1.5.3 // SPACING NORMALIZATION
+   Give the three archive-directory screens a
+   consistent vertical rhythm at the top.
+========================================= */
+.collection-header,
+.games-header,
+.media-header-v15 {
+    box-sizing: border-box;
+}
+
+/* Main collection keeps its simpler intro, but uses the same outer spacing. */
+.collection-header {
+    padding: 45px 20px 20px;
+}
+
+/* Games and Movies/TV contain the same amount of directory metadata,
+   so their headers now occupy the same space before the collage begins. */
+.games-header,
+.media-header-v15 {
+    width: 900px;
+    max-width: 90%;
+    min-height: 225px;
+    margin: 0 auto;
+    padding: 35px 20px 15px;
+}
+
+.games-collage,
+.media-collage-v15,
+.collage {
+    margin-top: 20px;
+}
+
+/* =========================================
+   VERSION 1.6 // MUSIC ARCHIVE DIRECTORY
+   Mirrors the established Games + Movies/TV
+   archive layout while giving Music its own
+   warm record-store / concert-file identity.
+========================================= */
+.music-page-v16 {
+    background: #d8d0bc;
+    color: #222;
+    padding-bottom: 50px;
+}
+
+.music-header-v16 {
+    box-sizing: border-box;
+    width: 900px;
+    max-width: 90%;
+    min-height: 225px;
+    margin: 0 auto;
+    padding: 35px 20px 15px;
+    text-align: center;
+    position: relative;
+}
+
+.music-header-v16 h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 8px 0 10px;
+}
+
+.music-header-v16 > p:not(.archive-number) {
+    color: #666;
+    margin: 0;
+}
+
+.music-icon-v16 { font-size: 48px; }
+
+.music-secret-v16 {
+    position: absolute;
+    top: 35px;
+    right: 15px;
+    padding: 8px 14px;
+    border: 3px solid #7b4c78;
+    color: #7b4c78;
+    font-weight: bold;
+    transform: rotate(7deg);
+}
+
+.music-quote-v16 {
+    display: inline-block;
+    margin-top: 22px;
+    padding-top: 12px;
+    border-top: 1px solid #aaa18e;
+    font-family: monospace;
+    color: #555;
+    line-height: 1.5;
+}
+
+.music-quote-v16 span { font-size: 12px; }
+
+.music-collage-v16 {
+    width: 900px;
+    max-width: 90%;
+    min-height: 610px;
+    margin: 20px auto;
+    position: relative;
+    background: #eee5cf;
+    border: 2px solid #aaa;
+    box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.music-dossier-v16 {
+    position: absolute;
+    width: 290px;
+    min-height: 190px;
+    padding: 25px;
+    color: white;
+    box-shadow: 0 10px 20px rgba(0,0,0,.28);
+    overflow: hidden;
+}
+
+.music-dossier-v16 h2 {
+    margin: 10px 0 5px;
+    font-size: 25px;
+}
+
+.music-dossier-v16 p {
+    margin: 0;
+    font-family: monospace;
+}
+
+.music-card-icon-v16 { font-size: 48px; }
+
+.compiling-v16 {
+    display: block;
+    margin-top: 20px;
+    font: bold 12px monospace;
+    opacity: .82;
+}
+
+.music-flavor-v16 {
+    display: block;
+    margin-top: 9px;
+    font: 10px monospace;
+    opacity: .62;
+    letter-spacing: 1px;
+}
+
+.straykids-v16 {
+    top: 70px;
+    left: 55px;
+    background: #542334;
+    transform: rotate(-5deg);
+    border-bottom: 4px solid #a45876;
+}
+
+.sinners-v16 {
+    top: 75px;
+    right: 55px;
+    background: #4d3821;
+    transform: rotate(4deg);
+    border-bottom: 4px solid #a9793f;
+}
+
+.hu-v16 {
+    bottom: 55px;
+    left: 50%;
+    background: #23202d;
+    transform: translateX(-50%) rotate(-2deg);
+    border: 2px solid #735f86;
+}
+
+.music-curator-v16 {
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff8dc;
+    border: 1px solid #aaa;
+    box-shadow: 0 8px 15px rgba(0,0,0,.2);
+    font-size: 35px;
+    z-index: 5;
+}
+
+.music-curator-v16 span {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.music-curator-v16 small {
+    font-family: monospace;
+    font-size: 9px;
+    color: #777;
+}
+
+.music-footer-v16 { text-align: center; margin-top: 25px; }
+.music-footer-v16 a { color: #333; font-weight: bold; }
+
+@media (max-width: 760px) {
+    .music-secret-v16 { position: static; display: inline-block; margin-bottom: 15px; }
+    .music-header-v16 h1 { font-size: 36px; }
+    .music-collage-v16 { min-height: auto; padding: 25px; box-sizing: border-box; }
+    .music-dossier-v16, .straykids-v16, .sinners-v16, .hu-v16 {
+        position: relative;
+        top: auto; right: auto; bottom: auto; left: auto;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 20px 0;
+        transform: none;
+    }
+    .music-curator-v16 {
+        position: relative;
+        top: auto; left: auto;
+        transform: none;
+        margin: 25px auto;
+    }
+}
+
+
+/* =========================================
+   VERSION 1.7 // INTERACTIVE MUSIC DOSSIERS
+========================================= */
+.music-file-link { text-decoration: none; color: inherit; display: block; transition: transform .18s ease, box-shadow .18s ease; }
+.straykids-v16.music-file-link:hover { transform: rotate(-3deg) scale(1.04); }
+.sinners-v16.music-file-link:hover { transform: rotate(3deg) scale(1.04); }
+.hu-v16.music-file-link:hover { transform: translateX(-50%) rotate(-1deg) scale(1.04); }
+
+.music-detail-page { color:#eee; display:flex; justify-content:center; align-items:center; padding:40px; min-height:100vh; box-sizing:border-box; }
+.music-detail-archive { width:1000px; max-width:95%; padding:45px; box-shadow:0 0 40px black; color:#eee; }
+.music-detail-archive h1 { font-size:50px; margin:10px 0 20px; }
+.music-detail-archive .archive-content { display:flex; gap:40px; margin-top:35px; }
+.music-detail-archive .placeholder-image { width:45%; min-height:350px; display:flex; flex-direction:column; justify-content:center; align-items:center; background:#080808; border:2px dashed #555; font-size:100px; }
+.music-detail-archive .placeholder-image span { font-size:14px; color:#888; margin-top:15px; }
+.music-detail-archive .archive-info { flex:1; color:#eee; }
+.music-detail-archive .archive-info h2, .music-detail-archive .archive-info>p, .music-detail-archive .fact-box p, .music-detail-archive .fact-box strong { color:#eee; }
+.music-detail-archive .fact-box { margin-top:25px; padding:20px; color:#eee; }
+
+.straykids-detail-page { background:#10070c; }
+.straykids-detail-archive { background:#21101a; border:2px solid #a83c72; }
+.straykids-detail-archive .file-number { color:#e17aad; }
+.straykids-detail-archive .classified-line { background:#5b1235; color:#ff9bca; }
+.straykids-detail-archive .placeholder-image { border-color:#8c3a64; }
+.straykids-detail-archive .fact-box { background:#160a11; border:1px solid #8c3a64; }
+.straykids-detail-archive .fact-box h3 { color:#f079b3; }
+.straykids-detail-archive .quote { border-left-color:#cf4b8b; color:#d9a8c0; }
+.straykids-detail-archive .back-button { background:#51142f; border-color:#a83c72; color:white; }
+.straykids-detail-archive .back-button:hover { background:#711d43; }
+
+.sinners-detail-page { background:#100b05; }
+.sinners-detail-archive { background:#21180e; border:2px solid #9b6c31; }
+.sinners-detail-archive .file-number { color:#d5aa69; }
+.sinners-detail-archive .classified-line { background:#573611; color:#f0c782; }
+.sinners-detail-archive .placeholder-image { border-color:#8e6738; }
+.sinners-detail-archive .fact-box { background:#160f08; border:1px solid #8e6738; }
+.sinners-detail-archive .fact-box h3 { color:#e3b66e; }
+.sinners-detail-archive .quote { border-left-color:#b67a31; color:#d7bb91; }
+.sinners-detail-archive .back-button { background:#4a2e10; border-color:#9b6c31; color:white; }
+.sinners-detail-archive .back-button:hover { background:#684318; }
+
+.hu-detail-page { background:#070a08; }
+.hu-detail-archive { background:#111713; border:2px solid #66785d; }
+.hu-detail-archive .file-number { color:#a8ba9c; }
+.hu-detail-archive .classified-line { background:#293628; color:#c6d6b9; }
+.hu-detail-archive .placeholder-image { border-color:#5f7058; }
+.hu-detail-archive .fact-box { background:#0b100c; border:1px solid #5f7058; }
+.hu-detail-archive .fact-box h3 { color:#b8c99f; }
+.hu-detail-archive .quote { border-left-color:#7f956e; color:#b6c0aa; }
+.hu-detail-archive .back-button { background:#273325; border-color:#66785d; color:white; }
+.hu-detail-archive .back-button:hover { background:#394a35; }
+
+@media (max-width:700px) { .music-detail-page{padding:20px}.music-detail-archive{padding:25px}.music-detail-archive h1{font-size:36px}.music-detail-archive .archive-content{flex-direction:column}.music-detail-archive .placeholder-image{width:100%;box-sizing:border-box} }
+
+
+/* =========================================
+   VERSION 1.7.2 // HOVER CONSISTENCY PATCH
+   Keep the Collection folders and Music files
+   equally interactive on pointer hover.
+========================================= */
+
+/* Later Movies/TV positioning rules were overriding the generic
+   .interest-card:hover transform because they are more specific. */
+.collection-page .movies-tv:hover {
+    transform: scale(1.08) rotate(0deg);
+    box-shadow: 0 20px 35px rgba(0,0,0,.35);
+    z-index: 10;
+}
+
+/* Give all three Music dossier links the same lift/pop behavior as
+   the files in the Movies/TV and Games folders. */
+.music-dossier-v16.music-file-link {
+    transition: transform .25s ease, box-shadow .25s ease;
+    cursor: pointer;
+}
+
+.music-page-v16 .straykids-v16.music-file-link:hover {
+    transform: scale(1.06) rotate(0deg);
+    box-shadow: 0 20px 35px rgba(0,0,0,.38);
+    z-index: 10;
+}
+
+.music-page-v16 .sinners-v16.music-file-link:hover {
+    transform: scale(1.06) rotate(0deg);
+    box-shadow: 0 20px 35px rgba(0,0,0,.38);
+    z-index: 10;
+}
+
+.music-page-v16 .hu-v16.music-file-link:hover {
+    transform: translateX(-50%) scale(1.06) rotate(0deg);
+    box-shadow: 0 20px 35px rgba(0,0,0,.38);
+    z-index: 10;
+}
+
+@media (max-width: 760px) {
+    .music-page-v16 .straykids-v16.music-file-link:hover,
+    .music-page-v16 .sinners-v16.music-file-link:hover,
+    .music-page-v16 .hu-v16.music-file-link:hover {
+        transform: scale(1.02);
+    }
+}
+
+/* Music dossiers: same layout as Games and Movies, original accent palettes. */
+.music-detail-archive .archive-info { min-width: 0; }
+.music-detail-archive .placeholder-image { flex-shrink: 0; }
+.music-detail-archive .quote span { font-size: 13px; font-style: normal; }
+.straykids-detail-archive h1, .straykids-detail-archive .archive-info h2 { color: #f079b3; }
+.sinners-detail-archive h1, .sinners-detail-archive .archive-info h2 { color: #e3b66e; }
+.hu-detail-archive h1, .hu-detail-archive .archive-info h2 { color: #b8c99f; }
+
+/* Final directory spacing and collection placement. */
+.games-footer { margin-top: 12px; padding-bottom: 28px; }
+@media (min-width: 761px) {
+    .games-collage { min-height: 600px; margin-bottom: 12px; }
+    .collection-page .gaming { left: 70px; right: auto; transform: rotate(-4deg); }
+    .collection-page .movies-tv { right: 70px; left: auto; transform: rotate(4deg); }
+    .collection-page .gaming:hover, .collection-page .movies-tv:hover { transform: scale(1.08) rotate(0deg); }
+}
+
+/* Secret star: deliberately no hover animation or cursor cue. */
+.collection-center .archive-star {
+    display: inline-block;
+    color: inherit;
+    font: inherit;
+    line-height: inherit;
+    text-decoration: none;
+    cursor: inherit;
+}
+.collection-center .archive-star:focus-visible {
+    outline: 2px solid #9d7737;
+    outline-offset: 3px;
+}
+.collection-center .archive-star.restored {
+    filter: drop-shadow(0 0 4px #dc9500) drop-shadow(0 0 9px #f0be26);
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Claire's Collection of Cool Crap</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+        window.addEventListener('load', function () { window.scrollTo(0, 0); });
+    </script>
+</head>
+
+
+<body class="collection-page">
+
+
+    <header class="collection-header">
+
+
+        <p class="archive-number">
+            ARCHIVE DATABASE // FILE 001
+        </p>
+
+
+        <h1>
+            CLAIRE'S COLLECTION
+            <br>
+            OF COOL CRAP™
+        </h1>
+
+
+        <p>
+            An extremely serious documentation
+            of things Claire likes.
+        </p>
+
+
+    </header>
+
+
+
+    <main class="collage">
+
+
+        <!-- GAMES -->
+
+
+        <a
+            href="games.html"
+            class="interest-card gaming">
+
+            <span class="card-icon">
+                🎮
+            </span>
+
+            <h2>
+                GAMES
+            </h2>
+
+            <p>
+                ARCHIVE #001
+            </p>
+
+            <span class="open-file">
+                📂 OPEN FILE
+            </span>
+
+        </a>
+
+
+
+        <!-- MOVIES & TV -->
+
+
+        <a
+            href="movies-tv.html"
+            class="interest-card movies-tv">
+
+            <span class="card-icon">
+                📺
+            </span>
+
+            <h2>
+                MOVIES & TV
+            </h2>
+
+            <p>
+                ARCHIVE #002
+            </p>
+
+            <span class="open-file">
+                📂 OPEN FILE
+            </span>
+
+        </a>
+
+
+
+        <!-- MUSIC -->
+
+
+        <a
+            href="music.html"
+            class="interest-card music">
+
+            <span class="card-icon">
+                🎵
+            </span>
+
+            <h2>
+                MUSIC
+            </h2>
+
+            <p>
+                ARCHIVE #003
+            </p>
+
+            <span class="open-file">
+                📂 OPEN FILE
+            </span>
+
+        </a>
+
+
+        <!-- CENTER LABEL -->
+
+
+        <div class="collection-center">
+
+            <a id="archive-star" class="archive-star" href="after-hours/index.html?from=archives" aria-label="Star">⭐</a>
+
+            <span>
+                CLAIRE
+            </span>
+
+            <small>
+                COLLECTION CURATOR
+            </small>
+
+        </div>
+
+
+    </main>
+
+
+
+    <footer>
+
+        <a href="index.html">
+            🔐 RETURN TO ARCHIVE ENTRANCE
+        </a>
+
+    </footer>
+
+
+<script>
+    (() => {
+        const star = document.getElementById('archive-star');
+        const key = 'claireArchives.afterHours.v1';
+        function refreshStar() {
+            let saved = null;
+            try { saved = JSON.parse(localStorage.getItem(key) || 'null'); } catch (_) {}
+            const complete = saved ? saved.completed === true : location.hash === '#restored';
+            star.classList.toggle('restored', complete);
+            star.href = 'after-hours/index.html?from=archives' + (complete ? '&restored=1' : '');
+        }
+        refreshStar();
+        window.addEventListener('pageshow', refreshStar);
+        window.addEventListener('storage', refreshStar);
+    })();
+    </script>
+</body>
+
+</html>
