@@ -5,6 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stray Kids Archive</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .straykids-scrapbook .scrapbook-layout {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            aspect-ratio: 1.16;
+            isolation: isolate;
+        }
+        .straykids-scrapbook .scrapbook-photo {
+            position: absolute;
+            display: block;
+            height: auto;
+            max-width: none;
+            padding: 5px 5px 10px;
+            background: #f6efe9;
+            border: 1px solid #d9c9c9;
+            box-shadow: 2px 5px 12px #0009;
+        }
+        .straykids-scrapbook .scrapbook-band {
+            width: 43%;
+            left: 5%;
+            top: 5%;
+            transform: rotate(-3deg);
+            z-index: 1;
+        }
+        .straykids-scrapbook .scrapbook-extra {
+            width: 33%;
+            right: 9%;
+            top: 3.5%;
+            transform: rotate(3deg);
+            z-index: 1;
+        }
+        .straykids-scrapbook .scrapbook-friends {
+            width: 56%;
+            right: 5%;
+            bottom: 5%;
+            transform: rotate(3deg);
+            z-index: 2;
+        }
+        @media (max-width: 700px) {
+            .music-detail-archive .straykids-scrapbook {
+                min-height: 0;
+                padding: 12px 0;
+            }
+        }
+    </style>
 </head>
 <body class="music-detail-page straykids-detail-page">
 <main class="music-detail-archive straykids-detail-archive">
@@ -12,7 +58,13 @@
     <h1>🎤 STRAY KIDS</h1>
     <div class="classified-line">TOP SECRET // CLAIRE ARCHIVES</div>
     <section class="archive-content">
-        <div class="placeholder-image">🎤<span>IMAGE PLACEHOLDER</span></div>
+        <div class="placeholder-image straykids-scrapbook">
+            <div class="scrapbook-layout">
+                <img class="scrapbook-photo scrapbook-band" src="images/stray-kids.webp" alt="Stray Kids performing at the concert" width="1536" height="2048">
+                <img class="scrapbook-photo scrapbook-extra" src="images/skz.webp" alt="Stray Kids members waving to the audience" width="1536" height="2048">
+                <img class="scrapbook-photo scrapbook-friends" src="images/concert.webp" alt="Claire and her friend enjoying their concert outing" width="2048" height="1536">
+            </div>
+        </div>
         <div class="archive-info">
             <h2>SUBJECT: STRAY KIDS</h2>
             <p>Claire's favorite K-pop group.</p>

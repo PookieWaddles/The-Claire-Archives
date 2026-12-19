@@ -3,7 +3,28 @@
     <head>
         <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>The HU Archive</title><link rel="stylesheet" href="style.css">
-    </head>
+        <style>
+        .sinners-detail-archive .archive-photo-frame {
+            position: relative;
+        }
+        .sinners-detail-archive .archive-photo {
+            position: absolute;
+            display: block;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: auto;
+            height: auto;
+            max-width: calc(100% - 28px);
+            max-height: calc(100% - 28px);
+            object-fit: contain;
+            padding: 5px 5px 10px;
+            background: #f6efe9;
+            border: 1px solid #d9c9c9;
+            box-shadow: 2px 5px 12px #0009;
+        }
+    </style>
+</head>
     <body class="music-detail-page sinners-detail-page">
         <main class="music-detail-archive sinners-detail-archive">
             <p class="file-number">ARCHIVE FILE // 003-B</p>
@@ -12,7 +33,9 @@
             
             
             <section class="archive-content">
-            <div class="placeholder-image">🐎<span>IMAGE PLACEHOLDER</span></div>
+            <div class="placeholder-image archive-photo-frame">
+            <img class="archive-photo" src="images/the-hu.webp" alt="The HU band members with their instruments" width="1200" height="900">
+        </div>
             <div class="archive-info">
                 <h2>SUBJECT: THE HU</h2>
                 <p>Claire turns into a viking while listening to them. (No really, they can just do that...)</p>

@@ -5,6 +5,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fall Out Boy Archive</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .fob-scrapbook .scrapbook-layout {
+            position: relative;
+            width: 100%;
+            max-width: 440px;
+            aspect-ratio: 1.10;
+            isolation: isolate;
+        }
+        .fob-scrapbook .scrapbook-photo {
+            position: absolute;
+            display: block;
+            height: auto;
+            max-width: none;
+            padding: 5px 5px 10px;
+            background: #f6efe9;
+            border: 1px solid #d9c9c9;
+            box-shadow: 2px 5px 12px #0009;
+        }
+        .fob-scrapbook .scrapbook-left {
+            width: 43%;
+            left: 5%;
+            top: 5%;
+            transform: rotate(-4deg);
+            z-index: 1;
+        }
+        .fob-scrapbook .scrapbook-right {
+            width: 43%;
+            right: 5%;
+            top: 5%;
+            transform: rotate(4deg);
+            z-index: 1;
+        }
+        .fob-scrapbook .scrapbook-center {
+            width: 46%;
+            left: 27%;
+            bottom: 5%;
+            transform: rotate(-1deg);
+            z-index: 2;
+        }
+        @media (max-width: 700px) {
+            .music-detail-archive .fob-scrapbook {
+                min-height: 0;
+                padding: 12px 0;
+            }
+        }
+    </style>
 </head>
 <body class="music-detail-page hu-detail-page">
 <main class="music-detail-archive hu-detail-archive">
@@ -12,7 +58,13 @@
     <h1>🎸 FALL OUT BOY</h1>
     <div class="classified-line">TOP SECRET // CLAIRE ARCHIVES</div>
     <section class="archive-content">
-        <div class="placeholder-image">🎸<span>IMAGE PLACEHOLDER</span></div>
+        <div class="placeholder-image fob-scrapbook">
+            <div class="scrapbook-layout">
+                <img class="scrapbook-photo scrapbook-left" src="images/fob-american-beauty.webp" alt="American Beauty/American Psycho album cover" width="640" height="640">
+                <img class="scrapbook-photo scrapbook-right" src="images/fob-save-rock-and-roll.webp" alt="Save Rock and Roll album cover" width="300" height="300">
+                <img class="scrapbook-photo scrapbook-center" src="images/fob-cork-tree.webp" alt="From Under the Cork Tree album cover" width="640" height="631">
+            </div>
+        </div>
         <div class="archive-info">
             <h2>SUBJECT: FALL OUT BOY</h2>
             <p>Claire's favorite of the Emo Trinity.</p>
