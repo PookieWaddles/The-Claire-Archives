@@ -5,6 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cyberpunk 2077 Archive</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .cyber-archive .archive-photo-frame {
+            position: relative;
+        }
+        .cyber-archive .archive-photo {
+            position: absolute;
+            display: block;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: auto;
+            height: auto;
+            max-width: calc(100% - 28px);
+            max-height: calc(100% - 28px);
+            object-fit: contain;
+            padding: 5px 5px 10px;
+            background: #f6efe9;
+            border: 1px solid #d9c9c9;
+            box-shadow: 2px 5px 12px #0009;
+        }
+    </style>
 </head>
 <body class="cyber-page game-detail-page">
     <main class="game-detail-archive cyber-archive">
@@ -12,7 +33,9 @@
         <h1>🤖 CYBERPUNK 2077</h1>
         <div class="classified-line">TOP SECRET // CLAIRE ARCHIVES</div>
         <section class="archive-content">
-            <div class="placeholder-image">🤖<span>IMAGE PLACEHOLDER</span></div>
+            <div class="placeholder-image archive-photo-frame">
+                <img class="archive-photo" src="images/cyberpunk-2077.webp" alt="Claire holding her Cyberpunk 2077 V Funko Pop" width="1536" height="2048">
+            </div>
             <div class="archive-info">
                 <h2>SUBJECT: CYBERPUNK 2077</h2>
                 <p>Claire Thinks Cyberpunk is rad.</p>
