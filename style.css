@@ -1667,3 +1667,158 @@ main.cyber-archive { background: #101313; border: 2px solid #b8ad18; }
 .collection-center .archive-star.restored {
     filter: drop-shadow(0 0 4px #dc9500) drop-shadow(0 0 9px #f0be26);
 }
+
+
+/* Responsive update — keep the original desktop collage rules intact.
+   On narrow screens, use normal document flow instead of fixed positions. */
+@media (max-width: 900px) {
+    .archive-home { padding: 18px 12px; }
+    .login-screen {
+        width: min(100%, 650px);
+        padding: clamp(22px, 5vw, 40px);
+    }
+    .classified-stamp {
+        position: static;
+        display: inline-block;
+        margin: 0 0 14px;
+        font-size: 13px;
+    }
+    .archive-icon { font-size: 56px; }
+    .login-screen h1 {
+        font-size: clamp(24px, 5.5vw, 40px);
+        letter-spacing: 2px;
+        overflow-wrap: anywhere;
+    }
+    .subtitle { letter-spacing: 2px; }
+    .warning { margin: 20px 0; letter-spacing: 1px; }
+    .login-box { padding: clamp(14px, 4vw, 30px); }
+    .login-box input, .login-box button { min-height: 48px; }
+
+    .collection-page, .games-page, .media-page-v15, .music-page-v16 {
+        padding: 0 12px 28px;
+    }
+    .collection-header, .games-header, .media-header-v15, .music-header-v16 {
+        width: 100%;
+        max-width: 640px;
+        min-height: 0;
+        margin: 0 auto;
+        padding: 24px 4px 12px;
+    }
+    .collection-header h1, .games-header h1, .media-header-v15 h1, .music-header-v16 h1 {
+        font-size: clamp(24px, 6.4vw, 40px);
+        margin: 10px 0;
+        overflow-wrap: anywhere;
+    }
+    .archive-number { overflow-wrap: anywhere; font-size: 12px; }
+    .games-secret, .music-secret-v16 {
+        position: static;
+        display: table;
+        margin: 12px auto;
+        font-size: 13px;
+    }
+    .media-header-v15 .media-note { max-width: 100%; }
+    .collage, .games-collage, .media-collage-v15, .music-collage-v16 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 26px;
+        width: min(100%, 530px);
+        max-width: none;
+        min-height: 0;
+        margin: 10px auto 20px;
+        padding: 24px clamp(20px, 7vw, 40px);
+    }
+    .collection-page .collage > .interest-card,
+    .games-page .games-collage > .game-dossier,
+    .media-page-v15 .media-collage-v15 > .show-dossier,
+    .music-page-v16 .music-collage-v16 > .music-dossier-v16 {
+        position: relative;
+        inset: auto;
+        display: block;
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 400px;
+        min-height: 0;
+        margin: 0;
+        padding: 20px;
+        transform: rotate(-2deg);
+        overflow-wrap: anywhere;
+    }
+    .collection-page .collage > .interest-card:nth-of-type(2),
+    .games-page .games-collage > .game-dossier:nth-of-type(2),
+    .media-page-v15 .media-collage-v15 > .show-dossier:nth-of-type(2),
+    .music-page-v16 .music-collage-v16 > .music-dossier-v16:nth-of-type(2) {
+        transform: rotate(2deg);
+    }
+    /* No desktop translateX offsets on mobile, including sticky touch hover. */
+    .collection-page .collage > .interest-card:hover,
+    .games-page .games-collage > .game-dossier:hover,
+    .media-page-v15 .media-collage-v15 > .show-dossier:hover,
+    .music-page-v16 .music-collage-v16 > .music-dossier-v16:hover {
+        transform: rotate(0deg) scale(1.02);
+    }
+    .interest-card h2, .game-dossier h2, .show-dossier h2, .music-dossier-v16 h2 {
+        font-size: clamp(20px, 5vw, 26px);
+    }
+    .collage > .collection-center, .games-collage > .games-center,
+    .media-page-v15 .media-collage-v15 > .media-curator-v15,
+    .music-collage-v16 > .music-curator-v16 {
+        position: relative;
+        inset: auto;
+        transform: none;
+        margin: 2px 0 0;
+        max-width: 100%;
+        flex: none;
+    }
+    .collection-center .archive-star {
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    footer { margin: 16px auto 0; }
+    footer a { display: inline-block; padding: 12px 6px; line-height: 1.4; }
+
+    body.resident-page, body.game-detail-page, body.dragon-page, body.cyber-page,
+    body.show-detail-page, body.music-detail-page {
+        padding: 12px;
+        align-items: flex-start;
+    }
+    main.resident-archive, main.game-detail-archive, main.dragon-archive,
+    main.cyber-archive, main.show-detail-archive, main.music-detail-archive {
+        width: min(100%, 670px);
+        max-width: 100%;
+        padding: clamp(15px, 4vw, 30px);
+        margin: auto 0;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+    .resident-archive h1, .game-detail-archive h1, .dragon-archive h1,
+    .cyber-archive h1, .show-detail-archive h1, .music-detail-archive h1 {
+        font-size: clamp(25px, 6.5vw, 42px);
+        line-height: 1.15;
+    }
+    main:is(.resident-archive, .game-detail-archive, .show-detail-archive, .music-detail-archive) .archive-content {
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 22px;
+    }
+    main:is(.resident-archive, .game-detail-archive, .show-detail-archive, .music-detail-archive) .archive-content .placeholder-image {
+        width: 100%;
+        min-width: 0;
+        min-height: clamp(250px, 80vw, 430px);
+    }
+    main:is(.resident-archive, .game-detail-archive, .show-detail-archive, .music-detail-archive) .archive-content .archive-photo-frame {
+        min-height: clamp(250px, 90vw, 460px);
+    }
+    main:is(.resident-archive, .game-detail-archive, .show-detail-archive, .music-detail-archive) .archive-content .fob-scrapbook,
+    main:is(.resident-archive, .game-detail-archive, .show-detail-archive, .music-detail-archive) .archive-content .straykids-scrapbook {
+        min-height: 0;
+        padding: 12px 0;
+    }
+    .archive-info { min-width: 0; }
+    .archive-info h2 { font-size: clamp(19px, 5vw, 24px); }
+    .fact-box, .quote { padding: 15px; }
+    .back-button { max-width: 100%; margin-top: 24px; line-height: 1.4; }
+}
